@@ -1,0 +1,6 @@
+Python (3.9+ recommended)
+Streamlit (for UI)
+Pandas (data processing)
+OpenAI Python SDK (to call Groq API)
+PyPDF2 (PDF parsing)
+python-dotenv (for environment variables)
